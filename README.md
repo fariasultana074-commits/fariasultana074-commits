@@ -128,41 +128,27 @@ GPA: 5.00 / 5.00 | 2019
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
-### 🥇 National Finalist – Brainchild Season 2.0
+### National Finalist, Brainchild Season 2.0
 
-**JnU AI & IT Fest 2026 | Jagannath University**
+JnU AI & IT Fest 2026 · Jagannath University
 
-- Selected among the Top 15 teams nationwide.
-- Presented **Circuvo**, an AI-powered smart waste management platform, to industry experts and judges.
-- **Certificate ID:** `JnUITTS-AIF-BC2007`
+Selected among the Top 15 teams nationwide for *Circuvo*, an AI-powered smart waste management platform, presented to industry experts and judges.
+
+Certificate ID: `JnUITTS-AIF-BC2007` · [Verify](YOUR_BRAINCHILD_CERTIFICATE_LINK)
 
 ---
 
-### 🎓 Certified Digital Marketer – Creative IT Institute
+## 🎓 Certifications
 
-- Successfully completed the Professional Digital Marketing Course.
-- **Grade:** A+
+### Certified Digital Marketer – Creative IT Institute
+
+Successfully completed the Professional Digital Marketing Course with Grade A+.
+
 - **Course Duration:** 19 September 2025 – 22 March 2026
 - **Certificate Issue Date:** 11 May 2026
-- **Certificate ID:** `DM-25093229`
 
-#### 📜 Professional Digital Marketing Certificate
-
-<p align="center">
-  <a href="./08d08d99-bbca-4896-8e8a-a290d884f3d5.jpeg">
-    <img
-      src="./08d08d99-bbca-4896-8e8a-a290d884f3d5.jpeg"
-      alt="Faria Sultana - Professional Digital Marketing Certificate from Creative IT Institute"
-      width="700"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <i>Click the certificate image to view it in full size.</i>
-</p>
+Certificate ID: `DM-25093229` · [Verify](./08d08d99-bbca-4896-8e8a-a290d884f3d5.jpeg)
 
 ---
-
