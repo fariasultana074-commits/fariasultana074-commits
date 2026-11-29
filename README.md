@@ -1,1 +1,1 @@
-# Faria-Sultana
+# FariaSultana
