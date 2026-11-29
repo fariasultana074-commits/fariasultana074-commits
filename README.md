@@ -120,6 +120,17 @@ GPA: 5.00 / 5.00 | 2019
 - Worked on both frontend and backend development.
 
 
+---
+
+### 🎓 Certified Digital Marketer – Creative IT Institute
+
+- Successfully completed the Professional Digital Marketing Course.
+- **Grade:** A+
+- **Duration:** 19 September 2025 – 22 March 2026
+- **Certificate Issue Date:** 11 May 2026
+- **Certificate ID:** `DM-25093229`
+
+
 ### 📜 Certificate
 
 <p align="center">
