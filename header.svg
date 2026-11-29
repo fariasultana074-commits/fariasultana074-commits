@@ -1,0 +1,188 @@
+
+<!-- ================= PROFILE HEADER ================= -->
+
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Faria Sultana - Profile Header"/>
+</p>
+
+<!-- ================= SOCIAL LINKS ================= -->
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/faria-sultana-453398399/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:fariasultana074@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  📍 Dhaka, Bangladesh
+</p>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## 👩‍💻 About Me
+
+I am a Computer Science and Engineering graduate from **BRAC University** with an interest in software development, machine learning, research, and digital marketing.
+
+I have hands-on experience in SEO, keyword research, website audits, and content optimization. I enjoy combining technical knowledge with creative problem-solving to develop practical solutions.
+
+I also bring leadership experience as a former School Student Council President, along with strong communication, teamwork, and organizational skills.
+
+---
+
+<!-- ================= TECHNICAL SKILLS ================= -->
+
+## 🛠️ Technical Skills
+
+| Category | Skills |
+|---|---|
+| Programming Languages | Python, Java, SQL, HTML |
+| Machine Learning | PyTorch, Wildlife Re-Identification, Deep Learning Research |
+| Web Development | React, Node.js, Express.js, MongoDB, MERN Stack |
+| Digital Marketing | SEO, Keyword Research, Website Audit, Content Optimization, Competitor Analysis |
+| Marketing & Analytics Tools | Google Keyword Planner, Google Analytics, Google Search Console |
+| Design & Editing Tools | Canva, Figma, Adobe Photoshop, CapCut |
+| Professional Skills | Leadership, Communication, Teamwork, Time Management, Problem Solving |
+
+---
+
+<!-- ================= EXPERIENCE ================= -->
+
+## 💼 Professional Experience
+
+### Digital Marketer
+**Creative IT | Professional Digital Marketing Training**
+
+*2025 – 2026*
+
+- Conducted keyword research for SEO using Google Keyword Planner.
+- Performed SEO audits and applied SEO guidelines to websites.
+- Used Google Analytics and Google Search Console.
+- Optimized website content to improve search visibility.
+- Researched competitors to identify marketing trends and opportunities.
+- Edited images and short videos using Photoshop, Canva, Figma, and CapCut.
+- Supported online promotions and marketing campaigns.
+
+### Student Tutor
+
+*2023 – Present*
+
+- Teach and mentor students.
+- Plan lessons and track student progress.
+
+---
+
+<!-- ================= EDUCATION ================= -->
+
+## 🎓 Education
+
+### Bachelor of Science in Computer Science and Engineering
+**BRAC University**  
+Dhaka, Bangladesh | 2022 – Present
+
+### Higher Secondary Certificate (HSC) – Science
+**Viqarunnisa Noon School and College**  
+Dhaka, Bangladesh | GPA: 5.00 / 5.00 | 2021
+
+### Secondary School Certificate (SSC) – Science
+**Motijheel Model School and College**  
+Dhaka, Bangladesh | GPA: 5.00 / 5.00 | 2019
+
+---
+
+<!-- ================= RESEARCH ================= -->
+
+## 🔬 Research & Thesis
+
+### Failure Detection for Intracranial Hemorrhage Triage: Comparing Uncertainty Signals and Slice-to-Exam Aggregation Rules Under Cross-Dataset Shift
+
+**Undergraduate Thesis | BRAC University**
+
+- Studied how to identify head CT exams where a deep-learning intracranial hemorrhage classifier is likely to make incorrect predictions.
+- Compared six uncertainty signals and slice-to-exam aggregation rules.
+- Used ResNet-18 models on the RSNA 2019 and CQ500 datasets.
+- Demonstrated that slice-level risk aggregation matters more than the uncertainty signal used.
+- Improved failure-detection AUROC from 0.66–0.73 to 0.79–0.84.
+- Built a demo webpage that applies the resulting review rule.
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Academic Projects
+
+### 1. WildTrackID – Research Model: SAFA-ReID
+
+**Machine Learning Project | BRAC University**
+
+- Built a wildlife re-identification model to identify the same animal across images despite changes in viewpoint and lighting.
+- Used species-aware sampling and frequency-adaptive ArcFace loss.
+- Worked with the WildlifeReID-10k dataset.
+- Technologies: Python, PyTorch.
+
+### 2. Green Planet – MERN Stack Application
+
+**Software Engineering Project | BRAC University**
+
+- Built a full-stack web application for plant lovers to buy, sell, donate, and swap plants and share blogs.
+- Implemented JWT authentication with role-based access for Users, Merchants, and Admins.
+- Developed shopping cart, checkout, and merchant and admin dashboards.
+- Technologies: React, Node.js, Express.js, MongoDB.
+
+### 3. Prison Management System
+
+**Database Systems Project | BRAC University**
+
+- Designed and developed a database-driven system to manage prison operations.
+- Managed inmate and staff records.
+- Implemented features to add, search, and update information.
+- Developed the frontend, backend, and database.
+
+### 4. Hyper Local Resilience Network
+
+**Systems Analysis and Design Project | BRAC University**
+
+- Built a web-based platform displaying area-wise weather conditions, shelter information, and emergency alerts.
+- Connected users with administrators for alerts and updates.
+- Contributed to frontend, backend, and data handling, mainly focusing on frontend development.
+
+### 5. Sunken Relics – 3D Submarine Game
+
+**Computer Graphics Project | BRAC University**
+
+- Developed the frontend and backend of a 3D submarine game.
+
+---
+
+<!-- ================= LEADERSHIP ================= -->
+
+## 🏆 Leadership & Activities
+
+- **President, School Student Council:** Led council activities, coordinated members, and managed multiple responsibilities.
+- **General Member, BRAC University Community Service Club:** Participated in community service initiatives.
+
+---
+
+<!-- ================= LANGUAGES ================= -->
+
+## 🌐 Languages
+
+- Bangla – Fluent
+- English – Fluent
+- Hindi – Fluent
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <i>Always learning, building, researching, and growing.</i>
+</p>
+
+<p align="center">
+  Thank you for visiting my GitHub profile!
+</p>
