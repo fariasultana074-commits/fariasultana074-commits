@@ -128,18 +128,6 @@ GPA: 5.00 / 5.00 | 2019
 
 ---
 
-## 🏆 Achievements
-
-### National Finalist, Brainchild Season 2.0
-
-JnU AI & IT Fest 2026 · Jagannath University
-
-Selected among the Top 15 teams nationwide for *Circuvo*, an AI-powered smart waste management platform, presented to industry experts and judges.
-
-Certificate ID: `JnUITTS-AIF-BC2007` · [Verify](YOUR_BRAINCHILD_CERTIFICATE_LINK)
-
----
-
 ## 🎓 Certifications
 
 ### Certified Digital Marketer – Creative IT Institute
