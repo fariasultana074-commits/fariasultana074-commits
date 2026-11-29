@@ -1,4 +1,5 @@
- <p align="center">
+
+<p align="center">
   <img src="./header.svg" width="100%" alt="Faria Sultana"/>
 </p>
 
@@ -75,14 +76,15 @@ GPA: 5.00 / 5.00 | 2019
 
 ---
 
+## 🔬 Research & Thesis
 
-### 🧠 Undergraduate Thesis
+### Undergraduate Thesis
 
 **Failure Detection for Intracranial Hemorrhage Triage: Comparing Uncertainty Signals and Slice-to-Exam Aggregation Rules Under Cross-Dataset Shift**
 
-- Institution: BRAC University, Department of Computer Science and Engineering
-- Supervisor: Nazmul Islam
-- Team: 4 members
+- **Institution:** BRAC University, Department of Computer Science and Engineering
+- **Supervisor:** Nazmul Islam
+- **Team:** 4 members
 - Studied six uncertainty signals and slice-to-exam aggregation rules to identify potentially incorrect head CT predictions from deep-learning intracranial hemorrhage classifiers.
 - Used ResNet-18 models on the RSNA 2019 and CQ500 datasets.
 - Improved failure-detection AUROC from 0.66–0.73 to 0.79–0.84 through better slice-level risk aggregation.
@@ -93,32 +95,48 @@ GPA: 5.00 / 5.00 | 2019
 ## 💻 Academic Projects
 
 ### 1. 🌿 Green Planet – Full-Stack MERN Web Application
+
 - Developed a web platform for plant lovers to buy, sell, donate, and swap plants, as well as share blogs.
 - Implemented JWT authentication with role-based access for Users, Merchants, and Admins.
 - Developed shopping cart, checkout, and merchant and admin dashboards.
 - **Technologies:** React.js, Node.js, Express.js, MongoDB.
 
 ### 2. 🐾 WildTrackID Research Model: SAFA-ReID
+
 - Developed a wildlife re-identification model to identify the same animal across images despite changes in viewpoint and lighting.
 - Applied species-aware sampling and frequency-adaptive ArcFace loss.
 - Used the WildlifeReID-10k dataset.
 - **Technologies:** Python, PyTorch.
 
 ### 3. 🏥 Prison Management System – Database Systems
+
 - Designed and developed a database-driven system to manage prison operations.
 - Implemented inmate and staff record management with features to add, search, and update information.
 - Developed the frontend, backend, and database.
 - **Technologies:** Python, Java, SQL, HTML.
 
 ### 4. 🌍 Hyper Local Resilience Network – Web Application
+
 - Developed a web-based platform to display area-wise weather conditions, shelter information, and emergency alerts.
 - Connected users with administrators for alerts and updates.
 - Worked on frontend, backend, and data handling, with primary responsibility for frontend development.
 
 ### 5. 🎮 Sunken Relics – 3D Submarine Game
+
 - Developed a 3D submarine game as part of the Computer Graphics course.
 - Worked on both frontend and backend development.
 
+---
+
+## 🏆 Achievements & Certifications
+
+### 🥇 National Finalist – Brainchild Season 2.0
+
+**JnU AI & IT Fest 2026 | Jagannath University**
+
+- Selected among the Top 15 teams nationwide.
+- Presented **Circuvo**, an AI-powered smart waste management platform, to industry experts and judges.
+- **Certificate ID:** `JnUITTS-AIF-BC2007`
 
 ---
 
@@ -126,18 +144,25 @@ GPA: 5.00 / 5.00 | 2019
 
 - Successfully completed the Professional Digital Marketing Course.
 - **Grade:** A+
-- **Duration:** 19 September 2025 – 22 March 2026
+- **Course Duration:** 19 September 2025 – 22 March 2026
 - **Certificate Issue Date:** 11 May 2026
 - **Certificate ID:** `DM-25093229`
 
-
-### 📜 Certificate
+#### 📜 Professional Digital Marketing Certificate
 
 <p align="center">
-  <img
-    src="./digital-marketing-certificate.jpg"
-    alt="Professional Digital Marketing Certificate - Creative IT Institute"
-    width="700"
-  />
+  <a href="./08d08d99-bbca-4896-8e8a-a290d884f3d5.jpeg">
+    <img
+      src="./08d08d99-bbca-4896-8e8a-a290d884f3d5.jpeg"
+      alt="Faria Sultana - Professional Digital Marketing Certificate from Creative IT Institute"
+      width="700"
+    />
+  </a>
 </p>
+
+<p align="center">
+  <i>Click the certificate image to view it in full size.</i>
+</p>
+
+---
 
