@@ -119,14 +119,14 @@ GPA: 5.00 / 5.00 | 2019
 - Developed a 3D submarine game as part of the Computer Graphics course.
 - Worked on both frontend and backend development.
 
-### 🏆 Certified Digital Marketer – Professional Digital Marketing
 
-**Creative IT Institute | Grade A+**
+### 📜 Certificate
 
-Successfully completed the Professional Digital Marketing Course at Creative IT Institute.
+<p align="center">
+  <img
+    src="./digital-marketing-certificate.jpg"
+    alt="Professional Digital Marketing Certificate - Creative IT Institute"
+    width="700"
+  />
+</p>
 
-- **Credential:** Professional Digital Marketing Certificate
-- **Grade:** A+
-- **Course Duration:** 19 September 2025 – 22 March 2026
-- **Certificate Issue Date:** 11 May 2026
-- **Certificate ID:** DM-25093229
