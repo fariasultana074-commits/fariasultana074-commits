@@ -1,29 +1,20 @@
-
 <p align="center">
   <img src="./header.svg" width="100%" alt="Faria Sultana"/>
 </p>
 
 <p align="center">
-  <a href="https://faria-sultana-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/faria-sultana-453398399/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:fariasultana074@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="https://faria-sultana-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/faria-sultana-453398399/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="mailto:fariasultana074@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">📍 Dhaka, Bangladesh</p>
+<p align="center">📍 Dhaka, Bangladesh &nbsp;&nbsp;&nbsp; 🟢 <b>Open</b> to Opportunities</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am a Computer Science and Engineering student at BRAC University with interests in software development, machine learning, research, and digital marketing.
-
-I have hands-on experience in SEO, keyword research, website audits, and content optimization. I enjoy combining technical knowledge with creative problem-solving to develop practical solutions.
-
-I also bring leadership experience as a former School Student Council President, along with strong communication, teamwork, and organizational skills.
+I am a CSE student at BRAC University interested in software development, machine learning, research, and digital marketing. I have hands-on experience in SEO, keyword research, website audits and content optimization. As a former School Student Council President, I bring strong leadership, communication, teamwork and organizational skills.
 
 ---
 
