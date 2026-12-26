@@ -119,11 +119,6 @@
   <text x="1024" y="480" font-family="Georgia,serif" font-size="49" font-style="italic">Computer Science and Engineering</text>
 </g>
 
-<!-- Divider -->
-<path d="M1080 530 V610" stroke="#173653" stroke-width="3"/>
-<text x="1225" y="580" font-family="Arial" font-size="40" fill="#173653">Email</text>
-<path d="M1345 530 V610" stroke="#173653" stroke-width="3"/>
-
 <!-- Bottom waves -->
 <path d="M0 875 C300 820 480 1020 800 1024 H0Z" fill="#d5dfeb" opacity=".7"/>
 <path d="M2048 760 C1850 840 1780 940 1600 1024 H2048Z" fill="#173653" opacity=".4"/>
