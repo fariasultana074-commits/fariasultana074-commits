@@ -119,19 +119,8 @@
   <text x="1024" y="480" font-family="Georgia,serif" font-size="49" font-style="italic">Computer Science and Engineering</text>
 </g>
 
-<!-- LinkedIn -->
-<rect x="780" y="535" width="65" height="65" rx="9" fill="#0A66C2"/>
-<text x="812" y="585" text-anchor="middle" font-family="Arial" font-size="48" font-weight="bold" fill="#fff">in</text>
-<text x="870" y="580" font-family="Arial" font-size="40" fill="#173653">LinkedIn</text>
-
 <!-- Divider -->
 <path d="M1080 530 V610" stroke="#173653" stroke-width="3"/>
-
-<!-- Email -->
-<g transform="translate(1140 540)" fill="none" stroke="#173653" stroke-width="5">
-  <rect width="62" height="45" rx="2"/>
-  <path d="M2 3 L31 27 L60 3"/>
-</g>
 <text x="1225" y="580" font-family="Arial" font-size="40" fill="#173653">Email</text>
 <path d="M1345 530 V610" stroke="#173653" stroke-width="3"/>
 
