@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="80%" alt="Faria Sultana"/>
+  <img src="./header.svg" width="100%" alt="Faria Sultana"/>
 </p>
 
 <p align="center">
